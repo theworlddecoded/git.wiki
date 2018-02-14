@@ -15,3 +15,12 @@ git remote show origin
 
 //diff between local and repository
 git diff HEAD:pages/file.php pages/file.php
+
+//To delete a local branch, whether tracking or non-tracking, safely:
+git branch -d <branchname>
+
+//To delete a local branch, whether tracking or non-tracking, forcefully:
+git branch -D <branchname>
+
+//To delete a remote-tracking branch:
+git branch -rd <remote>/<branchname>
