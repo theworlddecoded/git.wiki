@@ -1,0 +1,20 @@
+|HTTPS|SSH|
+|1. Is suitable if you push to and pull from Bitbucket infrequently.|1. Is more effective if you push and pull from Bitbucket many times a day.|
+|2. Requires you to enter a password each time you connect.|2. Removes the need to enter a password each time you connect.|
+
+The URL you use to access a repository depends on the connection protocol (HTTPS or SSH)
+
+|HTTP|https://<repo_owner>@bitbucket.org/<accountname>/<reponame>.git|
+|SSH|git@bitbucket.org:<repo_owner>/<reponame>.git|
+||ssh://git@bitbucket.org/<repo_owner>/<reponame>.git|
+
+#+BEGIN_QUOTE
+root@localhost~# ssh-keygen
+#+END_QUOTE
+
+Click on avatar -> Account Settings -> SSH KEYS -> ADD THE PUBLIC KEY (id_rsa.pub)
+
+CHECK YOUR CONNECTION FROM THIS MACHINE USING
+#+BEGIN_QUOTE
+root@localhost~# ssh -T git@bitbucket.org
+#+END_QUOTE
