@@ -1,1 +1,4 @@
-custom footer
+#### GIT tutorial
+(17:52) https://www.youtube.com/watch?v=Y9XZQO1n_7c
+https://try.github.io
+http://gitreal.codeschool.com
