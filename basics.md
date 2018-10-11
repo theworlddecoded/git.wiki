@@ -18,6 +18,11 @@ git remote show origin
 //diff between local and repository
 git diff HEAD:pages/file.php pages/file.php
 
+// list remote branches
+git branch -r 
+// list all branches
+git branch -a
+
 //To delete a local branch, whether tracking or non-tracking, safely:
 git branch -d <branchname>
 
