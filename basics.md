@@ -2,6 +2,8 @@
 git remote add origin https://...repository_name.git
 git remote set-url origin git@...repository_name.git
 
+//list them all
+git config -l
 //one hour
 git config --global credential.helper 'cache --timeout 3600'
 
