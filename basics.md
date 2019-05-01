@@ -4,16 +4,21 @@ git config -l
 
 
 git init .
-//or
-git clone _repo_url_ .
-//or
+//and
 git remote add origin https://...repository_name.git
 git remote set-url origin git@...repository_name.git
 
 git remote -v
+
+//or
+git clone _repo_url_here_ .
+//or
+
+
+
+
+
 git remote show origin
-
-
 
 //one hour
 git config --global credential.helper 'cache --timeout 3600'
