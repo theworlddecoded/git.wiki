@@ -17,6 +17,7 @@ git clone _repo_url_here_ .
 
 
 git add .
+git commit 
 
 
 
@@ -28,8 +29,12 @@ git remote show origin
 //will set username
 git config --global user.name "your_user_name_here"
 
+
+//will set email
+git config --global user.name "your_user_name_here"
+
 //will show username
-git config --global user.name
+git config --global user.email "your@email.here"
 
 //one hour
 git config --global credential.helper 'cache --timeout 3600'
