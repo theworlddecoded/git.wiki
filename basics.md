@@ -16,6 +16,11 @@ git clone _repo_url_here_ .
 
 
 
+git add .
+
+
+
+
 
 
 git remote show origin
