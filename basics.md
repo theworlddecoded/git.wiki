@@ -14,14 +14,8 @@ git remote -v
 git clone _repo_url_here_ .
 //or
 
-
-
 git add .
 git commit 
-
-
-
-
 
 
 git remote show origin
