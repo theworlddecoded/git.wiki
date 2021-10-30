@@ -19,6 +19,7 @@ git commit
 
 // remove commits from github/remote repository
 
+git reset --hard [commit_number_first7_digit]
 git rebase -i [commit_number_first7_digit]
 git push origin --force
 
