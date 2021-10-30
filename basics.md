@@ -17,6 +17,11 @@ git clone _repo_url_here_ .
 git add .
 git commit 
 
+// remove commits from github/remote repository
+
+git rebase -i [commit_number_first7_digit]
+git push origin --force
+
 
 git remote show origin
 
